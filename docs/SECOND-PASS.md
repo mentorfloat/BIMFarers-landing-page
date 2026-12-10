@@ -256,6 +256,56 @@ The 404 page scores 66 for SEO in Lighthouse only because it is deliberately `no
   versions and may be linked from outside the site (for example the Autodesk
   App Store listing), so they stay until the owner decides.
 
+## Marketing and SEO sweep (round 8)
+
+### Copy
+Reference: how WSP, Arup and NDY describe building services. They name the
+disciplines plainly (mechanical, electrical, hydraulics, fire), use plain headings
+and avoid slogans. Changes follow that.
+
+| Before | After |
+| --- | --- |
+| From design intent to site-ready detail. | Engineering, models and drawings for MEP contractors. |
+| Pipe penetrations, placed in seconds. | Insert pipe penetrations automatically. |
+| Start with the task. / Make the scope clear. / Build around your team. | Review the workflow. / Agree the scope. / Build and test. |
+| Engineers, modellers and software developers. (Practice h1) | Building services engineers and BIM modellers. |
+| We turn complex building services into clear, coordinated information. | We produce building services designs, coordinated Revit models and shop drawings for contractors. |
+| Writing on BIM and construction. | Articles on BIM and construction. |
+| Explore Revit tools / explore our work | Revit tools and plugins / see our projects |
+| Work with us. (careers band) | Careers / Join the team. |
+
+Kept as decided: "Better coordinated. Ready to build.", "What are you working on?",
+"What would you rather do less of?" and the Small, Mid and Large scale labels.
+
+**Article titles.** Two 2023 titles used AI-style phrasing and were too long for
+search results. They are now "Built-to-Rent Apartments: A Contractor's
+Perspective" and "2023 in Review: The Australian Construction Industry". The URLs
+and the article text are unchanged.
+
+### SEO
+- Every page title is unique and 60 characters or fewer. The homepage title now
+  includes "Melbourne", and every indexable description is 130–160 characters.
+- Meta and schema descriptions were rewritten to describe each page's content,
+  replacing "revolutionising", "trending" and "this blog post".
+- **Duplicate content.** The Journal page repeated the homepage's enquiry band word
+  for word (21% overlap); it now has its own wording. The highest overlap between
+  any two pages is now 5%, which is the shared article titles.
+- **Thin page.** The Practice page gained a factual paragraph on services and
+  project types, with a link to the projects (179 → 211 words).
+- **Originality spot check.** Distinctive sentences from the articles and privacy
+  policy were searched as exact phrases; no copies were found elsewhere.
+- Lighthouse SEO is 100 on every page tested; axe and html-validate report 0 issues.
+
+### Still for the owner
+- **Homepage headline.** The homepage `h1` ("Better coordinated. Ready to build.")
+  carries no search terms. The page title and description do, which is enough, but
+  a plain sub-heading such as "Building services engineering and BIM, Melbourne"
+  would help search engines if you want it.
+- **Page addresses.** The URLs (`/aboutus`, `/automation`, `/blog`) don't match the
+  menu names (Practice, Revit tools, Journal). Renaming them needs redirects,
+  which GitHub Pages can't do natively, so they are left as they are.
+- **Privacy policy.** The policy text is legal wording and was not edited.
+
 ## Please verify before release
 
 0. **Map on the real domain.** Open the Practice page on the live or preview site

@@ -1,32 +1,32 @@
 [
   {
     "file": "index.html",
-    "title": "BIM Farers | Engineering, BIM & Revit Automation",
-    "description": "Engineering, BIM modelling, shop drawings and Revit automation for building services contractors. A connected team in Melbourne and Kuala Lumpur.",
+    "title": "Building Services Engineering & BIM, Melbourne | BIM Farers",
+    "description": "MEP engineering, BIM modelling and coordination, shop drawings and Revit plugins for building services contractors. Offices in Melbourne and Kuala Lumpur.",
     "jsonld": "index.jsonld.html"
   },
   {
     "file": "aboutus.html",
-    "title": "The Practice | BIM Farers",
-    "description": "Meet the engineers, BIM modellers and software developers behind BIM Farers. Based in Melbourne, Australia and Kuala Lumpur, Malaysia.",
+    "title": "About Us | BIM Farers, Melbourne and Kuala Lumpur",
+    "description": "BIM Farers is a building services engineering and BIM practice founded in Melbourne in 2022, with a team in Kuala Lumpur. Meet our engineers and modellers.",
     "nav": "aboutus"
   },
   {
     "file": "automation.html",
-    "title": "Revit Tools & Custom Automation | BIM Farers",
-    "description": "Explore BIM Farers Revit tools on the Autodesk App Store and discuss custom automation for your modelling and drafting workflows.",
+    "title": "Revit Plugins and Custom Automation | BIM Farers",
+    "description": "BIMF Tools Revit plugins for building services, including automatic pipe penetrations, and custom Revit API development for repeated modelling tasks.",
     "nav": "automation"
   },
   {
     "file": "blog.html",
-    "title": "Journal | BIM Farers",
-    "description": "Perspectives from practice on building services engineering, BIM coordination and construction technology.",
+    "title": "Journal: Articles on BIM and Construction | BIM Farers",
+    "description": "Articles on building services engineering, BIM coordination and construction technology, written from the contractor's side of the project.",
     "nav": "blog"
   },
   {
     "file": "privacypolicy-plugin.html",
     "title": "BIMF Tools Privacy Policy | BIM Farers",
-    "description": "Privacy policy for the BIMF Tools Autodesk Revit plugin. Effective 11 February 2024."
+    "description": "Privacy policy for BIMF Tools, the BIM Farers plugin for Autodesk Revit: what the plugin collects, Autodesk's own data practices and how to contact us."
   },
   {
     "file": "404.html",
@@ -43,23 +43,23 @@
   {
     "file": "1-building-information-modelling.html",
     "title": "Building Information Modelling (BIM): The Future for Tradies",
-    "description": "Discover how Building Information Modelling (BIM) is revolutionising the construction industry and what it means for tradies through this blog post.",
+    "description": "What BIM means for building services trades: coordinating in a shared model, finding clashes before site, and the software contractors use.",
     "schema": "1-building-information-modelling.schema.html",
     "nav": "blog",
     "social": "journal-bim.jpg"
   },
   {
     "file": "2-built-to-rent.html",
-    "title": "Navigating The Built-to-rent Landscape: A Contractor's Perspective",
-    "description": "This blog post introduces the trending Built-to-rent building model and outlines the design considerations for builders and contractors.",
+    "title": "Built-to-Rent Apartments: A Contractor's Perspective",
+    "description": "What makes built-to-rent apartments different for builders and contractors, from long-term durability to energy use and building services design.",
     "schema": "2-built-to-rent.schema.html",
     "nav": "blog",
     "social": "journal-btr.jpg"
   },
   {
     "file": "3-construction-recap-2023.html",
-    "title": "2023 Recap of the Australian Construction Industry: Embracing Digital Transformation",
-    "description": "This blog post recaps the construction industry of 2023 and explores the importance of construction digitalisation.",
+    "title": "2023 in Review: The Australian Construction Industry",
+    "description": "The Australian construction industry in 2023: builder collapses, rising costs, and how contractors took up BIM, cloud software and other digital tools.",
     "schema": "3-construction-recap-2023.schema.html",
     "nav": "blog",
     "social": "journal-recap.jpg"
